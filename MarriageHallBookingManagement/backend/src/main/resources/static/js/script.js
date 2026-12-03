@@ -1,4 +1,4 @@
-const API = 'http://localhost:8080/api/v1/hall-bookings';
+const API = '/api/v1/hall-bookings';
 let bookings = [];
 let modal;
 
